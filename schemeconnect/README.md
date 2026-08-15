@@ -1,117 +1,390 @@
-# SchemeConnect (தமிழ்நாடு மாணவ நலத் திட்டம்)
+# 🌿 SchemeConnect
 
-> **Discover. Understand. Connect.**  
-> *A modern full-stack web platform helping students in Tamil Nadu discover government scholarships, educational assistance, financial support, and student welfare schemes.*
+### AI-Powered Student Scheme Discovery Platform for Tamil Nadu
+
+**SchemeConnect** is a modern web application designed to help students discover, understand, and access **Tamil Nadu government scholarships and student welfare schemes** from one convenient platform.
+
+Instead of searching across multiple websites and portals, students can use SchemeConnect to explore relevant schemes based on their **education level, eligibility, category, and requirements**.
+
+> 🎓 **Discover. Understand. Apply.**
 
 ---
 
-## 🌟 Key Features
+## ✨ Why SchemeConnect?
 
-1. **Fixed Responsive Bottom Navigation with Centered ConnectAI Dock**
-   - **Desktop:** Centered, floating elevated navigation dock (`Home | Explore | Eligibility | ✨ ConnectAI | Saved | Profile`).
-   - **Mobile / Tablet:** Fixed bottom navigation bar optimized for touch with safe-area support.
-   - **ConnectAI Center Button:** Prominent circular/pill styling with emerald glow, sparkle indicator, hover scaling, and active state.
+Government schemes can be difficult to discover because information is often distributed across different websites, departments, notifications, and portals.
 
-2. **ConnectAI Bilingual Intelligent Assistant**
-   - **Multilingual:** Full native support for **English** and **Tamil (தமிழ்)** with session persistence.
-   - **Speech & Voice:** Browser Web Speech API recognition (English + Tamil input) and Speech Synthesis voice output.
-   - **Database Grounded:** Strictly grounded on the SchemeConnect database to eliminate hallucinations.
-   - **Action-Oriented Intent System:** Recognizes natural requests (`SEARCH_SCHEMES`, `CHECK_ELIGIBILITY`, `SAVE_SCHEME`, `TRACK_APPLICATION`, `SHOW_DEADLINES`, `SHOW_DOCUMENTS`, etc.) and renders rich interactive UI action buttons (`[View Scheme]`, `[Check Eligibility]`, `[Save Scheme]`, `[Track Application]`, `[Official Website]`).
-   - **Context-Aware:** Direct integration from any scheme page ("Ask ConnectAI about this Scheme").
+SchemeConnect aims to make this process:
 
-3. **Deterministic Eligibility Engine**
-   - 100% rule-based evaluation based on official Tamil Nadu Government criteria:
-     - Education level & course
-     - 6th to 12th Government school background
-     - Family income threshold
-     - Community category (OC, BC, BCM, MBC, DNC, SC, SCA, ST)
-     - First-generation graduate status
-     - Benchmark disability (UDID >= 40%)
-   - Transparent scoring breakdown showing **Matched criteria (✓)**, **Missing details**, and **Verification notes**.
+✅ **Simple** — Find schemes from one place
+✅ **Personalized** — Discover schemes relevant to your profile
+✅ **Accessible** — Understand eligibility and requirements clearly
+✅ **Modern** — Clean, responsive and easy-to-use interface
+✅ **AI-Powered** — Get intelligent assistance through **ConnectAI**
 
-4. **Scheme Catalog & Discovery**
-   - Comprehensive seed dataset with verified Tamil Nadu & Central schemes:
-     - *Moovalur Ramamirtham Ammaiyar Pudhumai Penn Scheme* (₹1,000/mo)
-     - *Tamil Pudhalvan Scheme* (₹1,000/mo)
-     - *7.5% Government School Student Horizontal Reservation Scheme* (100% Free College + Hostel)
-     - *First Generation Graduate Tuition Fee Concession*
-     - *Post-Matric Scholarship for SC/ST/SCC*
-     - *BC/MBC/DNC Welfare Scholarship & Free Hostels*
-     - *AICTE Pragati Scholarship for Girls* (₹50,000/yr)
-     - *Chief Minister Research Fellowship (CMRF)* (₹25,000/mo)
-     - *Free Laptop Scheme, NMMS, Disability Grants, etc.*
-   - Real-time search, multi-faceted filtering, and sorting (Relevance, Deadline, Most Popular, Benefit Amount).
+---
 
-5. **Saved Schemes & Application Progress Tracker**
-   - Bookmark favorite scholarships.
-   - Track application stages: `Interested` → `Planning to Apply` → `Documents Preparing` → `Applied` → `Under Review` → `Approved`.
-   - Add personal document checklists and notes per scheme.
+## 🚀 Key Features
 
-6. **Student Profile & Preferences**
-   - Profile completion score meter.
-   - Socio-economic and academic preferences synchronized with eligibility checking.
+### 🔎 Smart Scheme Discovery
 
-7. **Government Administration Dashboard**
-   - Real-time metrics: Total Schemes, Active Portals, Expiring Soon, Student Discoveries.
-   - Scheme CRUD modal, deadline editor, and verification status manager.
+Browse and search student-focused Tamil Nadu government schemes using an intuitive interface.
 
-8. **Design & Theming**
-   - Professional White + Dark Green palette (`#064E3B`, `#047857`, `#10B981`, `#F8FAFC`).
-   - True application-wide Light & Dark mode support.
+### 🎯 Personalized Recommendations
+
+Find schemes based on student information such as:
+
+* Education level
+* Course / program
+* Institution type
+* Category
+* Eligibility criteria
+* Other relevant requirements
+
+### 🤖 ConnectAI
+
+Your intelligent assistant for scheme-related questions.
+
+ConnectAI can help students understand:
+
+* Which schemes may be relevant
+* Eligibility requirements
+* Required documents
+* Application information
+* Scheme-related questions
+
+### 📋 Scheme Details
+
+Each scheme can provide structured information including:
+
+* 📌 Scheme name
+* 🏛️ Government department
+* 🎓 Eligibility
+* 💰 Benefits
+* 📄 Required documents
+* 📅 Application information
+* 🔗 Official application link
+
+### 🕒 Scheme Status
+
+Keep track of scheme availability and avoid wasting time on expired opportunities.
+
+### 🔐 Secure Authentication
+
+Students can securely sign in and access personalized features.
+
+### 🌗 Light & Dark Mode
+
+A professional interface designed for comfortable usage in different environments.
+
+### 📱 Responsive Design
+
+Designed to work smoothly across:
+
+* 💻 Desktop
+* 💻 Laptop
+* 📱 Mobile
+* 📟 Tablet
+
+---
+
+## 🎨 Design Philosophy
+
+SchemeConnect follows a **clean, professional and student-friendly design system**.
+
+### Color Direction
+
+**Primary:** Dark Green 🌿
+**Background:** White / Neutral
+**Accent:** Subtle green tones
+
+The design focuses on:
+
+> **Clarity + Trust + Accessibility + Simplicity**
+
+### Typography
+
+The application uses **Inter** as its primary typeface for a clean and highly readable digital experience.
+
+---
+
+## 🧠 How SchemeConnect Works
+
+```text
+                    ┌─────────────────────┐
+                    │       Student       │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   Create Profile    │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │  Explore Schemes    │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │ Eligibility Filter  │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │ Recommended Schemes │
+                    └──────────┬──────────┘
+                               │
+                ┌──────────────┴──────────────┐
+                ▼                             ▼
+       ┌─────────────────┐           ┌─────────────────┐
+       │ Scheme Details  │           │    ConnectAI    │
+       └────────┬────────┘           └────────┬────────┘
+                │                             │
+                └──────────────┬──────────────┘
+                               ▼
+                    ┌─────────────────────┐
+                    │ Official Application│
+                    └─────────────────────┘
+```
 
 ---
 
 ## 🛠️ Technology Stack
 
-- **Framework:** Next.js (App Router, TypeScript, React 19)
-- **Styling:** Tailwind CSS, shadcn/ui design patterns, Lucide Icons
-- **Database & Auth:** Supabase PostgreSQL with Row Level Security (RLS) policies
-- **AI & Intent Engine:** Deterministic intent parser & LLM abstraction layer with bilingual prompt templates
-- **Voice:** HTML5 Web Speech API (Recognition + Synthesis)
-- **Deployment:** Vercel
+| Layer           | Technology      |
+| --------------- | --------------- |
+| Frontend        | Next.js / React |
+| Styling         | Tailwind CSS    |
+| Language        | TypeScript      |
+| Authentication  | Supabase Auth   |
+| Database        | Supabase        |
+| AI Assistant    | ConnectAI       |
+| Typography      | Inter           |
+| Icons           | Lucide Icons    |
+| Version Control | Git & GitHub    |
+
+> The stack may evolve as the project develops.
 
 ---
 
-## 🚀 Getting Started
+## 📁 Project Structure
 
-### 1. Installation
+```text
+schemeconnect/
+│
+├── public/
+│   ├── images/
+│   └── assets/
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── lib/
+│   │   └── supabase/
+│   ├── types/
+│   └── ...
+│
+├── .env.local
+├── package.json
+├── tailwind.config.*
+├── tsconfig.json
+└── README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/schemeconnect.git
+```
+
+### 2. Navigate into the project
 
 ```bash
 cd schemeconnect
+```
+
+### 3. Install dependencies
+
+```bash
 npm install
 ```
 
-### 2. Environment Variables
+### 4. Configure environment variables
 
-Create `.env.local` using `.env.example`:
+Create a `.env.local` file:
 
 ```env
-NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
-SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
-
-AI_API_KEY=your-ai-key
-AI_BASE_URL=https://api.openai.com/v1
-AI_MODEL=gpt-4o-mini
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 ```
 
-*(Note: SchemeConnect includes a complete in-memory fallback store so it runs instantly out-of-the-box even without active cloud API keys.)*
+Add any additional environment variables required by the AI or other services used by your deployment.
 
-### 3. Database Migration
-
-Run `scripts/migrate.sql` inside your Supabase SQL editor to create all required tables (`profiles`, `student_profiles`, `schemes`, `saved_schemes`, `scheme_applications`, `notifications`, `chat_history`) with complete Row Level Security (RLS).
-
-### 4. Development Server
+### 5. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open:
 
-### 5. Production Build
+```text
+http://localhost:3000
+```
+
+---
+
+## 🔐 Environment Variables
+
+Never commit sensitive credentials or secret API keys to GitHub.
+
+Example:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+```
+
+Keep your `.env.local` file in `.gitignore`.
+
+---
+
+## 🧩 Core Modules
+
+### 👤 Student Profile
+
+Stores relevant information that can be used to improve scheme discovery and recommendations.
+
+### 🏛️ Scheme Directory
+
+A centralized catalog of student-oriented government schemes.
+
+### 🔍 Search & Filters
+
+Helps students quickly narrow down relevant opportunities.
+
+### 🤖 ConnectAI
+
+Provides an AI-powered conversational interface for scheme discovery and explanation.
+
+### 📊 Recommendation Engine
+
+Matches student information with available scheme requirements.
+
+### 🔗 Application Redirects
+
+Directs students to official government sources whenever an application is available online.
+
+---
+
+## 🎯 Target Users
+
+SchemeConnect is primarily designed for:
+
+🎓 School students
+🎓 College students
+🎓 Higher-education students
+🎓 Students searching for scholarships
+🎓 Students looking for Tamil Nadu government educational benefits
+
+---
+
+## 🌱 Project Vision
+
+### Our vision is simple:
+
+> **Make every eligible student aware of the opportunities available to them.**
+
+SchemeConnect aims to reduce the gap between **government welfare programs and the students who need them**.
+
+Instead of students asking:
+
+> *“What schemes are available for me?”*
+
+SchemeConnect should help answer:
+
+> **“Here are the schemes you may be eligible for.”**
+
+---
+
+## 🔮 Future Roadmap
+
+* [ ] Advanced eligibility matching
+* [ ] AI-powered scheme recommendations
+* [ ] Scheme deadline notifications
+* [ ] Saved / bookmarked schemes
+* [ ] Application tracking
+* [ ] Improved multilingual support
+* [ ] Tamil language support
+* [ ] More government departments
+* [ ] Personalized student dashboard
+* [ ] Official-source verification workflow
+* [ ] Analytics for scheme discovery
+
+---
+
+## 🛡️ Accuracy & Trust
+
+Scheme information can change over time.
+
+SchemeConnect should prioritize **official government sources** when presenting eligibility, benefits, deadlines, and application information.
+
+Students should always verify important details on the relevant official government portal before submitting an application.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+### Contribution workflow
 
 ```bash
-npm run build
-npm run start
+git checkout -b feature/your-feature
 ```
+
+Make your changes, test them, and then:
+
+```bash
+git add .
+git commit -m "Add: your feature"
+git push origin feature/your-feature
+```
+
+Create a Pull Request on GitHub.
+
+---
+
+## 📄 License
+
+This project is currently intended as an educational / development project.
+
+Add your preferred license here, such as:
+
+```text
+MIT License
+```
+
+---
+
+## 👨‍💻 Project
+
+**SchemeConnect**
+AI-powered student scheme discovery platform
+
+Built with ❤️ to make government opportunities easier to discover.
+
+### 🌿 SchemeConnect
+
+**Discover • Understand • Apply**
+
+---
+
+<p align="center">
+  <b>Made for students. Built for accessibility. Powered by technology.</b>
+</p>
